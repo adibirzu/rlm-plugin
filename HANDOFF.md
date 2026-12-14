@@ -39,4 +39,4 @@ Updated: 2026-12-14 from `main` at `f8e2610b12a8b8aa3e493b994e159b81251bc6a8`. F
 ## Pointers
 - Status owner: unknown.
 - Other state files present: `CHANGELOG.md`.
-- Re-check with `python3 -I tools/hl-handoff-audit.py --check --repo .` from harness-library.
+- Re-check with `python3 -I <path-to-harness-library>/tools/hl-handoff-audit.py --check --repo <path-to-this-checkout>`.
