@@ -3,7 +3,7 @@
 Updated: 2026-12-14 from `main` at `f8e2610b12a8b8aa3e493b994e159b81251bc6a8`. Facts below were read from the repo and GitHub on that date; anything not found is marked unknown.
 
 ## Purpose
-- RLM Plugin v3.0 for Claude Code — Recursive Language Models with dual execution modes, git-aware incremental analysis, memory persistence, and multi-agent orchestration
+- RLM Plugin v3.0 for Claude Code - Recursive Language Models with dual execution modes, git-aware incremental analysis, memory persistence, and multi-agent orchestration
 - Repo: adibirzu/rlm-plugin (public); default branch `main`.
 
 ## Done
